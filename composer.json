@@ -28,9 +28,9 @@
 		}
 	],
 	"require": {
-		"php": "^7.2 || ^8.2",
+		"php": "^8.2",
 		"colinmollenhour/credis": "~1.7",
-		"psr/log": "~1.0"
+		"psr/log": "^3.0"
 	},
 	"suggest": {
 		"ext-pcntl": "REQUIRED for forking processes on platforms that support it (so anything but Windows).",
