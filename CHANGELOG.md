@@ -2,7 +2,7 @@
 
 * Bump `psr/log` to `^3.0`. `Resque_Log::log()` now matches the PSR-3 v3
   signature (`string|\Stringable $message`, `: void` return).
-* PHP 8.2 or later is now required (PHP 7 support dropped).
+* PHP 8.4 or later is now required (PHP 7 support dropped).
 
 ## 1.3 (2013-??-??) - Current Master
 
